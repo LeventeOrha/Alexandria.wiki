@@ -28,7 +28,7 @@ If you want to see what books you have on a specific shelf.
     - You may use "All" or "Mind" to list out all books on all shelves
     - Or leave it empty, to see available shelves
 2. Pick your book you want to see the details of (or press Enter to return to the main menu)
-3. Continue reading at [Modify a book](#modify_a_book)
+3. Continue reading at [Modify a book](#modify-a-book)
 
 # Search in my library
 
@@ -37,7 +37,7 @@ When you want to do a specific search, either for an author, a title, a shelf, o
 1. Type the name of the four options down (you are able to search by publishing date (`date`), starting date (`start`), ending date (`end`) or cover image link (`img`), but those are kind of unrealistic...)
 2. Type the value you want to search for (or leave empty to list all books)
 3. Pick your book you want to see the details of (or press Enter to return to the main menu)
-4. Continue reading at [Modify a book](#modify_a_book)
+4. Continue reading at [Modify a book](#modify-a-book)
 
 # Talk with the librarian
 
