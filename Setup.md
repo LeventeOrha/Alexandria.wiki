@@ -1,13 +1,22 @@
 # Installation
 
 First and foremost, clone this repository to your computer:
-`$ git clone https://github.com/LeventeOrha/Alexandria.git`
+
+```
+git clone https://github.com/LeventeOrha/Alexandria.git
+```
 
 Then enter it,
-`$ cd Alexandria`
+
+```
+cd Alexandria
+```
 
 At last, install it as a package (might require Admin priviliges):
-`$ pip install .`
+
+```
+pip install .
+```
 
 This command will install the whole repository, and all other, necessary packages. 
 
@@ -50,7 +59,9 @@ At first use, you need to include two API keys:
 
 Inside the folder `Alexandria`, run:
 
-`$ python master.py`
+```
+python master.py
+```
 
 At first run, it will not be able to find the API keys, so you need to add them. When prompted to do so, select `y`, and then paste first your Google Books API key (then press Enter), then your Gemini API key. 
 
