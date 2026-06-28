@@ -70,6 +70,8 @@ Which one do you want to change?
 4. Export your library either in CSV or YAML format
 5. Import your library from CSV file
 
+Please note that changing any settings also requires a restart of the program - switching a language for example will not happen until you restart the app.
+
 # Exit
 
 Every modification saved, the program exits.
