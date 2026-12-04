@@ -4,8 +4,13 @@ Here, you can find information about:
 
 * [Setup](https://github.com/LeventeOrha/Alexandria/wiki/Setup)
     * Installation
-    * Aquiring your API keys
     * Start of use
+
+* [Start with the CMD version](https://github.com/LeventeOrha/Alexandria/wiki/Start-with-the-CMD-version)
+
+* [Start with the GUI version](https://github.com/LeventeOrha/Alexandria/wiki/Start-with-the-GUI-version)
+
+* [Aquiring your API keys](https://github.com/LeventeOrha/Alexandria/wiki/Aquiring-your-API-keys)
 
 * [Useage](https://github.com/LeventeOrha/Alexandria/wiki/Useage)
 
